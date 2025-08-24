@@ -1,8 +1,7 @@
-package com.pulseshift.recyclerview
+package com.pulseshift.recyclerview.api
 
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
-
 
 object ApiClient {
     var retrofit = Retrofit.Builder()

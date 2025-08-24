@@ -1,4 +1,4 @@
-package com.pulseshift.recyclerview
+package com.pulseshift.recyclerview.ui
 
 import android.os.Bundle
 import androidx.activity.enableEdgeToEdge
@@ -6,8 +6,8 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.recyclerview.widget.GridLayoutManager
-import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.pulseshift.recyclerview.R
 
 class MainActivity : AppCompatActivity() {
     lateinit var rvNames: RecyclerView
@@ -40,5 +40,3 @@ class MainActivity : AppCompatActivity() {
         rvNames.adapter = namesAdapter
     }
 }
-
-

@@ -1,10 +1,12 @@
-package com.pulseshift.recyclerview
+package com.pulseshift.recyclerview.ui
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.pulseshift.recyclerview.model.Comment
+import com.pulseshift.recyclerview.R
 
 
 class CommentsRvAdapter(var comments: List<Comment>) : RecyclerView.Adapter<CommentViewHolder>() {

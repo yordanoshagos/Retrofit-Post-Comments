@@ -1,6 +1,4 @@
-package com.pulseshift.recyclerview
-
-import android.location.Address
+package com.pulseshift.recyclerview.model
 
 data class Post (
     var userId: Int,
@@ -10,4 +8,3 @@ data class Post (
 ){
 
 }
-

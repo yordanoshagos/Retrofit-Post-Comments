@@ -1,4 +1,4 @@
-package com.pulseshift.recyclerview
+package com.pulseshift.recyclerview.model
 
 data class Comment(
     val postId: Int,

@@ -1,10 +1,11 @@
-package com.pulseshift.recyclerview
+package com.pulseshift.recyclerview.ui
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
+import com.pulseshift.recyclerview.R
 
 class NamesRvAdapter(val names: List<String>):RecyclerView.Adapter<NamesViewHolder>() {
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): NamesViewHolder {

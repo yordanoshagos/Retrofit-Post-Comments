@@ -1,14 +1,16 @@
-package com.pulseshift.recyclerview
+package com.pulseshift.recyclerview.ui
 
 import android.content.Context
 import android.content.Intent
-import android.content.SyncContext
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.cardview.widget.CardView
 import androidx.recyclerview.widget.RecyclerView
+import com.pulseshift.recyclerview.R
+import com.pulseshift.recyclerview.ui.ViewPostActivity
+import com.pulseshift.recyclerview.model.Post
 
 class PostRVAdapter(val context: Context, val posts: List<Post>): RecyclerView.Adapter<PostsViewHolder>() {
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): PostsViewHolder {
